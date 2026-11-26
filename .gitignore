@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+uploads/*
+!uploads/.gitkeep
+models/selected_model/
+models/torch_cache/
+evaluation/reference_samples/*
+!evaluation/reference_samples/.gitkeep
+.pytest_cache/
