@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScriptSense</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div>
+      <h1>ScriptSense<svg viewBox="0 0 300 12" preserveAspectRatio="none"><path d="M2 7 C40 1, 70 12, 110 6 S190 2, 230 7 S280 9, 298 4" fill="none" stroke="#d8452f" stroke-width="3" stroke-linecap="round"/></svg></h1>
+      <p class="sub">write on the pad or upload full-page photos / multi-page PDFs. one unified AI model (Qwen3-VL-2B-Instruct) reads your text verbatim.</p>
+    </div>
+    <button class="b" id="theme" type="button">dark</button>
+  </div>
+
+  <div class="sheet">
+    <div class="pad" id="padBox"><canvas id="pad" width="900" height="480"></canvas></div>
+    <div class="preview" id="previewBox" hidden>
+      <img id="previewImg" alt="uploaded file preview">
+      <div class="preview-bar">
+        <span id="previewMeta"></span>
+        <button class="b sm" id="backToCanvas" type="button">switch back to drawing pad</button>
+      </div>
+    </div>
+    <div class="bar">
+      <button class="b on" id="pen" type="button">pen</button>
+      <button class="b" id="eraser" type="button">eraser</button>
+      <button class="b" id="undo" type="button">undo</button>
+      <button class="b" id="clear" type="button">clear</button>
+      <button class="b" id="up" type="button">upload photo / PDF</button>
+      <input type="file" id="file" accept=".jpg,.jpeg,.png,.webp,.bmp,.pdf,image/jpeg,image/png,image/webp,image/bmp,application/pdf" multiple hidden>
+      <label class="size">thickness <input type="range" id="size" min="0.5" max="2.5" step="0.1" value="1.1"></label>
+      <button class="b go" id="go" type="button">read it →</button>
+    </div>
+    <div class="subbar">
+      <span class="hint">handles handwriting, cursive, full notebook pages, multi-page PDFs, printed documents, numbers &amp; punctuation.</span>
+      <label class="chk"><input type="checkbox" id="suggestChk"> suggest correction (keeps original untouched)</label>
+    </div>
+  </div>
+
+  <div class="out">
+    <div class="note">
+      <div class="note-head">
+        <h3>what I read (original verbatim)</h3>
+        <div class="note-actions" id="noteActions" hidden>
+          <button class="b sm" id="copyBtn" type="button">copy</button>
+          <button class="b sm" id="dlBtn" type="button">download .txt</button>
+        </div>
+      </div>
+      <div class="page-tabs" id="pageTabs" hidden></div>
+      <div id="res" class="hint">nothing yet.</div>
+      <div id="suggestedBox" class="suggested" hidden></div>
+    </div>
+    <div class="shot" id="shot" hidden><h3>what I saw</h3><img id="img" alt="annotated result"></div>
+  </div>
+
+  <div class="eval-card">
+    <h3>personal handwriting benchmark (local only)</h3>
+    <div class="eval-row">
+      <textarea id="refInput" placeholder="Type the exact reference transcription for your drawing or uploaded sample to compute real CER, WER, Character Accuracy, and Word Accuracy..."></textarea>
+      <button class="b" id="evalBtn" type="button">evaluate accuracy</button>
+    </div>
+    <div id="evalOut" class="hint" style="margin-top:8px;">Samples stay strictly inside ScriptSense/evaluation/reference_samples/.</div>
+  </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

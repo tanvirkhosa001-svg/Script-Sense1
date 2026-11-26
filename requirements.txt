@@ -1,0 +1,10 @@
+torch
+torchvision
+flask
+opencv-python
+numpy
+pillow
+transformers
+pypdfium2
+accelerate
+psutil

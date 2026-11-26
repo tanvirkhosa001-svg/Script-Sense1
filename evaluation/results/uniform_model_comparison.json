@@ -1,0 +1,1235 @@
+[
+  {
+    "model_name": "EMNIST CNN",
+    "model_id": "models/emnist.pt (Net)",
+    "total_time_s": 1.25,
+    "rss_mb": 1061.2,
+    "vram_mb": 25.0,
+    "mean_cer": 0.2917,
+    "mean_wer": 0.7546,
+    "mean_char_acc_pct": 70.83,
+    "mean_punct_acc": 0.6232,
+    "exact_rate": 0.0,
+    "cases": [
+      {
+        "case": "1_handwritten_word",
+        "image_shapes": [
+          [
+            220,
+            700
+          ]
+        ],
+        "cer": 0.2222,
+        "wer": 1.0,
+        "char_acc_pct": 77.78,
+        "word_acc_pct": 0.0,
+        "punct_acc": 1.0,
+        "word_precision": 0.0,
+        "word_recall": 0.0,
+        "exact": false,
+        "time_s": 0.336,
+        "pred": "EduCatlon"
+      },
+      {
+        "case": "2_handwritten_sentence",
+        "image_shapes": [
+          [
+            210,
+            1300
+          ]
+        ],
+        "cer": 0.2105,
+        "wer": 0.8333,
+        "char_acc_pct": 78.95,
+        "word_acc_pct": 16.67,
+        "punct_acc": 1.0,
+        "word_precision": 0.1667,
+        "word_recall": 0.1667,
+        "exact": false,
+        "time_s": 0.104,
+        "pred": "Educatlon ls the vnost PoweAul weaPon."
+      },
+      {
+        "case": "3_long_paragraph",
+        "image_shapes": [
+          [
+            536,
+            1350
+          ]
+        ],
+        "cer": 0.1333,
+        "wer": 0.5128,
+        "char_acc_pct": 86.67,
+        "word_acc_pct": 48.72,
+        "punct_acc": 1.0,
+        "word_precision": 0.4872,
+        "word_recall": 0.4872,
+        "exact": false,
+        "time_s": 0.091,
+        "pred": "EdU6ation iS the MoSt PoWerFUl WeaPon\nWhi6h 40u 6an uSe to 6hange the World.\nGood OCR should read Full ParagraPhs\nFroM toP to bottoM without skiPPing lines\nor inVenting unrelated words when strokes\nare slightl4 tilted or 6onne6ted together."
+      },
+      {
+        "case": "4_cursive_connected",
+        "image_shapes": [
+          [
+            210,
+            1350
+          ]
+        ],
+        "cer": 0.9024,
+        "wer": 1.0,
+        "char_acc_pct": 9.76,
+        "word_acc_pct": 0.0,
+        "punct_acc": 0.0,
+        "word_precision": 0.0,
+        "word_recall": 0.0,
+        "exact": false,
+        "time_s": 0.037,
+        "pred": "HMMM rMWwMWWMM"
+      },
+      {
+        "case": "5_notebook_handwriting",
+        "image_shapes": [
+          [
+            280,
+            1200
+          ]
+        ],
+        "cer": 0.22,
+        "wer": 0.4,
+        "char_acc_pct": 78.0,
+        "word_acc_pct": 60.0,
+        "punct_acc": 0.5,
+        "word_precision": 0.6,
+        "word_recall": 0.6,
+        "exact": false,
+        "time_s": 0.063,
+        "pred": "Meet nne at 5 PM tOVnOrrOW.\nBrlng the blue notebook.l"
+      },
+      {
+        "case": "6_full_page_handwriting",
+        "image_shapes": [
+          [
+            866,
+            1350
+          ]
+        ],
+        "cer": 0.1275,
+        "wer": 0.5294,
+        "char_acc_pct": 87.25,
+        "word_acc_pct": 47.06,
+        "punct_acc": 0.8,
+        "word_precision": 0.4706,
+        "word_recall": 0.4706,
+        "exact": false,
+        "time_s": 0.216,
+        "pred": "Study Notes! Machlne Learnlng\nNeural networks learn layered Features\nFrovn large collectlons oF real exavnPles.\naradlent descent uPdates vnodel welghts\nsteP by steP to reduce Predlctlon error.\nKey Polnts to revlew beFore Frlday!\n1. Check valldatlon accuracy honestly.\n2. Avold oveFlttlng on svnall datasets.\n3. Test covnPlete Pages ln readlng order."
+      },
+      {
+        "case": "7_multi_page_handwriting",
+        "image_shapes": [
+          [
+            350,
+            1100
+          ],
+          [
+            350,
+            1100
+          ]
+        ],
+        "cer": 0.1298,
+        "wer": 0.5417,
+        "char_acc_pct": 87.02,
+        "word_acc_pct": 45.83,
+        "punct_acc": 1.0,
+        "word_precision": 0.4583,
+        "word_recall": 0.4583,
+        "exact": false,
+        "time_s": 0.071,
+        "pred": "Page One NOteS\nFlrst ParagraPh oF Page one.\nSecond llne ends cleanly.\nPage TWO NOteS\nContlnued on Page two.\nFlnal llne on Page two."
+      },
+      {
+        "case": "8_printed_textbook",
+        "image_shapes": [
+          [
+            404,
+            1300
+          ]
+        ],
+        "cer": 0.3475,
+        "wer": 0.7812,
+        "char_acc_pct": 65.25,
+        "word_acc_pct": 21.88,
+        "punct_acc": 0.5,
+        "word_precision": 0.2188,
+        "word_recall": 0.2188,
+        "exact": false,
+        "time_s": 0.086,
+        "pred": "CbaDteI 4! IlDeaI AlSebIa Baslcs\nA lDatIlx A oF slze lD x D lDaDs vectoIs\nII01D RnD lDto RnlD vla Y F Ax t b.\nElSeDvalues satlsB detlA - kIl F 0."
+      },
+      {
+        "case": "9_photographed_document",
+        "image_shapes": [
+          [
+            476,
+            1450
+          ]
+        ],
+        "cer": 0.1486,
+        "wer": 0.9,
+        "char_acc_pct": 85.14,
+        "word_acc_pct": 10.0,
+        "punct_acc": 1.0,
+        "word_precision": 0.1,
+        "word_recall": 0.1,
+        "exact": false,
+        "time_s": 0.063,
+        "pred": "PhotograPhed Page wIth deSk 6order.\nPevsPectIve warP keePs llnes readable."
+      },
+      {
+        "case": "10_mixed_hw_printed",
+        "image_shapes": [
+          [
+            428,
+            1300
+          ]
+        ],
+        "cer": 0.4385,
+        "wer": 0.85,
+        "char_acc_pct": 56.15,
+        "word_acc_pct": 15.0,
+        "punct_acc": 0.4286,
+        "word_precision": 0.1765,
+        "word_recall": 0.15,
+        "exact": false,
+        "time_s": 0.082,
+        "pred": "P2tlent N2Me! A2r2V K. P2tel\nNoM NeMm-WMMMMgl\nPreSCrlbed DOSe! 250Mg WlCe d211Y.\nSlgned! Dr. M. RaO 126l11l2026l"
+      },
+      {
+        "case": "11_numbers_punctuation",
+        "image_shapes": [
+          [
+            272,
+            1450
+          ]
+        ],
+        "cer": 0.2714,
+        "wer": 0.8182,
+        "char_acc_pct": 72.86,
+        "word_acc_pct": 18.18,
+        "punct_acc": 0.25,
+        "word_precision": 0.1818,
+        "word_recall": 0.1818,
+        "exact": false,
+        "time_s": 0.029,
+        "pred": "lnvolce H42! 26l11l2026 - F1j250.75 1509o oFF!l\nCOdeS! 4096j 1984j 735."
+      },
+      {
+        "case": "12_low_quality_photo",
+        "image_shapes": [
+          [
+            284,
+            1100
+          ]
+        ],
+        "cer": 0.3488,
+        "wer": 0.8889,
+        "char_acc_pct": 65.12,
+        "word_acc_pct": 11.11,
+        "punct_acc": 0.0,
+        "word_precision": 0.3333,
+        "word_recall": 0.4444,
+        "exact": false,
+        "time_s": 0.035,
+        "pred": "l The quIck brown Fox\njunIPS oVer the 1az4 dog ,\nl"
+      }
+    ]
+  },
+  {
+    "model_name": "RapidOCR (PP-OCRv4)",
+    "model_id": "rapidocr-onnxruntime 1.4.4",
+    "total_time_s": 34.17,
+    "rss_mb": 1132.1,
+    "vram_mb": 8.1,
+    "mean_cer": 0.0089,
+    "mean_wer": 0.062,
+    "mean_char_acc_pct": 99.11,
+    "mean_punct_acc": 1.0,
+    "exact_rate": 0.5833,
+    "cases": [
+      {
+        "case": "1_handwritten_word",
+        "image_shapes": [
+          [
+            220,
+            700
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 1.662,
+        "pred": "Education"
+      },
+      {
+        "case": "2_handwritten_sentence",
+        "image_shapes": [
+          [
+            210,
+            1300
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 3.619,
+        "pred": "Education is the most powerful weapon."
+      },
+      {
+        "case": "3_long_paragraph",
+        "image_shapes": [
+          [
+            536,
+            1350
+          ]
+        ],
+        "cer": 0.0167,
+        "wer": 0.1026,
+        "char_acc_pct": 98.33,
+        "word_acc_pct": 89.74,
+        "punct_acc": 1.0,
+        "word_precision": 0.8974,
+        "word_recall": 0.8974,
+        "exact": false,
+        "time_s": 2.646,
+        "pred": "Education is +he most powerful weapon\nwhich you can use to change +he world.\nGood OcR should read full paragraphs\nfrom top to bottom without skipping lines\nor inventing unrelated words when strokes\nare slightly tilted or connected +ogether."
+      },
+      {
+        "case": "4_cursive_connected",
+        "image_shapes": [
+          [
+            210,
+            1350
+          ]
+        ],
+        "cer": 0.0244,
+        "wer": 0.2,
+        "char_acc_pct": 97.56,
+        "word_acc_pct": 80.0,
+        "punct_acc": 1.0,
+        "word_precision": 0.8,
+        "word_recall": 0.8,
+        "exact": false,
+        "time_s": 3.106,
+        "pred": "Handwriting recognition worky better now."
+      },
+      {
+        "case": "5_notebook_handwriting",
+        "image_shapes": [
+          [
+            280,
+            1200
+          ]
+        ],
+        "cer": 0.02,
+        "wer": 0.1,
+        "char_acc_pct": 98.0,
+        "word_acc_pct": 90.0,
+        "punct_acc": 1.0,
+        "word_precision": 0.9,
+        "word_recall": 0.9,
+        "exact": false,
+        "time_s": 2.644,
+        "pred": "Meet me at 5 Pm tomorrow.\nBring the blue notebook!"
+      },
+      {
+        "case": "6_full_page_handwriting",
+        "image_shapes": [
+          [
+            866,
+            1350
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 3.197,
+        "pred": "Study Notes: Machine Learning\nNeural networks learn layered features\nfrom large collections of real examples.\nGradient descent updates model weights\nstep by step to reduce prediction error.\nKey points to review before Friday:\n1. Check validation accuracy honestly.\n2. Avoid overfitting on small datasets.\n3. Test complete pages in reading order."
+      },
+      {
+        "case": "7_multi_page_handwriting",
+        "image_shapes": [
+          [
+            350,
+            1100
+          ],
+          [
+            350,
+            1100
+          ]
+        ],
+        "cer": 0.0076,
+        "wer": 0.0417,
+        "char_acc_pct": 99.24,
+        "word_acc_pct": 95.83,
+        "punct_acc": 1.0,
+        "word_precision": 0.9583,
+        "word_recall": 0.9583,
+        "exact": false,
+        "time_s": 3.907,
+        "pred": "Page One Notes\nFirst paragraph of page\neone.\nSecond line ends cleanly.\nPage\nTwo Notes\nContinued on page two.\nFinal line on page two."
+      },
+      {
+        "case": "8_printed_textbook",
+        "image_shapes": [
+          [
+            404,
+            1300
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 2.532,
+        "pred": "Chapter 4: Linear Algebra Basics\nA matrix A of size m x n maps vectors\nfrom R^n into R^m via y = Ax + b.\nEigenvalues satisfy det(A - kI) = 0."
+      },
+      {
+        "case": "9_photographed_document",
+        "image_shapes": [
+          [
+            476,
+            1450
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 3.249,
+        "pred": "Photographed page with desk border.\nPerspective warp keeps lines readable."
+      },
+      {
+        "case": "10_mixed_hw_printed",
+        "image_shapes": [
+          [
+            428,
+            1300
+          ]
+        ],
+        "cer": 0.0385,
+        "wer": 0.3,
+        "char_acc_pct": 96.15,
+        "word_acc_pct": 70.0,
+        "punct_acc": 1.0,
+        "word_precision": 0.7368,
+        "word_recall": 0.7,
+        "exact": false,
+        "time_s": 2.373,
+        "pred": "Patient Name: Aarav K.Patel\nNotey: Needy follow-up ow Monday!\nPrescribed Dose: 250mg twice daily.\nSigned: Dr. M. Ra0 (26/11/2026)"
+      },
+      {
+        "case": "11_numbers_punctuation",
+        "image_shapes": [
+          [
+            272,
+            1450
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 2.958,
+        "pred": "Invoice #42: 26/11/2026 - $1,250.75 (50% off!)\nCodes: 4096, 1984, 735."
+      },
+      {
+        "case": "12_low_quality_photo",
+        "image_shapes": [
+          [
+            284,
+            1100
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 2.208,
+        "pred": "The quick brown\nfox\njumps over the lazy dog"
+      }
+    ]
+  },
+  {
+    "model_name": "TrOCR-Small-Handwritten",
+    "model_id": "microsoft/trocr-small-handwritten",
+    "total_time_s": 4.67,
+    "rss_mb": 1500.5,
+    "vram_mb": 270.4,
+    "mean_cer": 4.8737,
+    "mean_wer": 4.2458,
+    "mean_char_acc_pct": 83.93,
+    "mean_punct_acc": 0.7262,
+    "exact_rate": 0.3333,
+    "cases": [
+      {
+        "case": "1_handwritten_word",
+        "image_shapes": [
+          [
+            220,
+            700
+          ]
+        ],
+        "cer": 57.5556,
+        "wer": 48.0,
+        "char_acc_pct": 0.0,
+        "word_acc_pct": 0.0,
+        "punct_acc": 0.0,
+        "word_precision": 0.0,
+        "word_recall": 0.0,
+        "exact": false,
+        "time_s": 1.138,
+        "pred": "Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education. Education."
+      },
+      {
+        "case": "2_handwritten_sentence",
+        "image_shapes": [
+          [
+            210,
+            1300
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 0.072,
+        "pred": "Education is the most powerful weapon."
+      },
+      {
+        "case": "3_long_paragraph",
+        "image_shapes": [
+          [
+            536,
+            1350
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 0.467,
+        "pred": "Education is the most powerful weapon\nwhich you can use to change the world.\nGood OCR should read full paragraphs\nfrom top to bottom without skipping lines\nor inventing unrelated words when strokes\nare slightly tilted or connected together."
+      },
+      {
+        "case": "4_cursive_connected",
+        "image_shapes": [
+          [
+            210,
+            1350
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 0.091,
+        "pred": "Handwriting recognition works better now."
+      },
+      {
+        "case": "5_notebook_handwriting",
+        "image_shapes": [
+          [
+            280,
+            1200
+          ]
+        ],
+        "cer": 0.02,
+        "wer": 0.2,
+        "char_acc_pct": 98.0,
+        "word_acc_pct": 80.0,
+        "punct_acc": 1.0,
+        "word_precision": 0.8889,
+        "word_recall": 0.8,
+        "exact": false,
+        "time_s": 0.16,
+        "pred": "Meet me at 5PM tomorrow.\nBring the blue notebook!"
+      },
+      {
+        "case": "6_full_page_handwriting",
+        "image_shapes": [
+          [
+            866,
+            1350
+          ]
+        ],
+        "cer": 0.0058,
+        "wer": 0.0392,
+        "char_acc_pct": 99.42,
+        "word_acc_pct": 96.08,
+        "punct_acc": 1.0,
+        "word_precision": 0.9608,
+        "word_recall": 0.9608,
+        "exact": false,
+        "time_s": 0.763,
+        "pred": "study Notes: Machine Learning\nNeural networks learn layered features\nfrom large collections of real examples.\ngradient descent updates model weights\nstep by step to reduce prediction error.\nKey points to review before Friday:\n1. Check validation accuracy honestly.\n2. Avoid overfitting on small datasets.\n3. Test complete pages in reading order."
+      },
+      {
+        "case": "7_multi_page_handwriting",
+        "image_shapes": [
+          [
+            350,
+            1100
+          ],
+          [
+            350,
+            1100
+          ]
+        ],
+        "cer": 0.0153,
+        "wer": 0.0833,
+        "char_acc_pct": 98.47,
+        "word_acc_pct": 91.67,
+        "punct_acc": 1.0,
+        "word_precision": 0.9167,
+        "word_recall": 0.9167,
+        "exact": false,
+        "time_s": 0.368,
+        "pred": "Page One Notes\nFirst paragraph of page one.\nsecond line ends cleanly.\nPage Two Notes\ncontinued on page two.\nFinal line on page two."
+      },
+      {
+        "case": "8_printed_textbook",
+        "image_shapes": [
+          [
+            404,
+            1300
+          ]
+        ],
+        "cer": 0.1348,
+        "wer": 0.4688,
+        "char_acc_pct": 86.52,
+        "word_acc_pct": 53.12,
+        "punct_acc": 0.5,
+        "word_precision": 0.6923,
+        "word_recall": 0.5625,
+        "exact": false,
+        "time_s": 0.435,
+        "pred": "Chapter 4: Linear Algebra Basics\nA matrix A of size inxin maps vectors\nfrom Run into Rim via y-AX-b.\nFigenvalues satisfy det (A-kl ) - 0."
+      },
+      {
+        "case": "9_photographed_document",
+        "image_shapes": [
+          [
+            476,
+            1450
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 0.169,
+        "pred": "Photographed page with desk border.\nPerspective warp keeps lines readable."
+      },
+      {
+        "case": "10_mixed_hw_printed",
+        "image_shapes": [
+          [
+            428,
+            1300
+          ]
+        ],
+        "cer": 0.0538,
+        "wer": 0.3,
+        "char_acc_pct": 94.62,
+        "word_acc_pct": 70.0,
+        "punct_acc": 0.7143,
+        "word_precision": 0.7273,
+        "word_recall": 0.8,
+        "exact": false,
+        "time_s": 0.405,
+        "pred": "Patient Name: Aarav K. Patel\nNotes Needs follow-up on Monday!\nPrescribed Dosei 250mg twice daily.\nsigned: Dr. M. Rao ( 2611112026 )"
+      },
+      {
+        "case": "11_numbers_punctuation",
+        "image_shapes": [
+          [
+            272,
+            1450
+          ]
+        ],
+        "cer": 0.2571,
+        "wer": 0.6364,
+        "char_acc_pct": 74.29,
+        "word_acc_pct": 36.36,
+        "punct_acc": 0.5,
+        "word_precision": 0.3636,
+        "word_recall": 0.3636,
+        "exact": false,
+        "time_s": 0.297,
+        "pred": "IWOICO 642; 2611212026 - 31,250.75 ( 507-off\ncodes: 4096, 1984, 735."
+      },
+      {
+        "case": "12_low_quality_photo",
+        "image_shapes": [
+          [
+            284,
+            1100
+          ]
+        ],
+        "cer": 0.4419,
+        "wer": 1.2222,
+        "char_acc_pct": 55.81,
+        "word_acc_pct": 0.0,
+        "punct_acc": 0.0,
+        "word_precision": 0.3125,
+        "word_recall": 0.5556,
+        "exact": false,
+        "time_s": 0.23,
+        "pred": "I the quick brown fox\nimmps over the lay dog.\na b c d e f"
+      }
+    ],
+    "load_s": 1.12
+  },
+  {
+    "model_name": "TrOCR-Large-Handwritten",
+    "model_id": "microsoft/trocr-large-handwritten",
+    "total_time_s": 6.53,
+    "rss_mb": 2908.1,
+    "vram_mb": 1090.8,
+    "mean_cer": 0.0486,
+    "mean_wer": 0.258,
+    "mean_char_acc_pct": 95.14,
+    "mean_punct_acc": 0.6754,
+    "exact_rate": 0.3333,
+    "cases": [
+      {
+        "case": "1_handwritten_word",
+        "image_shapes": [
+          [
+            220,
+            700
+          ]
+        ],
+        "cer": 0.1111,
+        "wer": 1.0,
+        "char_acc_pct": 88.89,
+        "word_acc_pct": 0.0,
+        "punct_acc": 0.0,
+        "word_precision": 0.0,
+        "word_recall": 0.0,
+        "exact": false,
+        "time_s": 0.321,
+        "pred": "Education."
+      },
+      {
+        "case": "2_handwritten_sentence",
+        "image_shapes": [
+          [
+            210,
+            1300
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 0.177,
+        "pred": "Education is the most powerful weapon."
+      },
+      {
+        "case": "3_long_paragraph",
+        "image_shapes": [
+          [
+            536,
+            1350
+          ]
+        ],
+        "cer": 0.0167,
+        "wer": 0.0513,
+        "char_acc_pct": 98.33,
+        "word_acc_pct": 94.87,
+        "punct_acc": 0.5,
+        "word_precision": 0.9487,
+        "word_recall": 0.9487,
+        "exact": false,
+        "time_s": 0.88,
+        "pred": "Education is the most powerful weapon.\nwhich you can use to change the world.\nGood OCR should read full paragraphs\nfrom top to bottom without skipping lines\nor preventing unrelated words when strokes\nare slightly tilted or connected together."
+      },
+      {
+        "case": "4_cursive_connected",
+        "image_shapes": [
+          [
+            210,
+            1350
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 0.144,
+        "pred": "Handwriting recognition works better now."
+      },
+      {
+        "case": "5_notebook_handwriting",
+        "image_shapes": [
+          [
+            280,
+            1200
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 0.248,
+        "pred": "Meet me at 5 PM tomorrow.\nBring the blue notebook!"
+      },
+      {
+        "case": "6_full_page_handwriting",
+        "image_shapes": [
+          [
+            866,
+            1350
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 1.332,
+        "pred": "Study Notes: Machine Learning\nNeural networks learn layered features\nfrom large collections of real examples.\nGradient descent updates model weights\nstep by step to reduce prediction error.\nKey points to review before Friday:\n1. Check validation accuracy honestly.\n2. Avoid overfitting on small datasets.\n3. Test complete pages in reading order."
+      },
+      {
+        "case": "7_multi_page_handwriting",
+        "image_shapes": [
+          [
+            350,
+            1100
+          ],
+          [
+            350,
+            1100
+          ]
+        ],
+        "cer": 0.0382,
+        "wer": 0.2083,
+        "char_acc_pct": 96.18,
+        "word_acc_pct": 79.17,
+        "punct_acc": 0.5,
+        "word_precision": 0.7917,
+        "word_recall": 0.7917,
+        "exact": false,
+        "time_s": 0.671,
+        "pred": "Page One Notes.\nFirst paragraph of page one.\nsecond line ends clearly.\nPage Two Notes.\ncontinued on page two.\nFinal line on page two."
+      },
+      {
+        "case": "8_printed_textbook",
+        "image_shapes": [
+          [
+            404,
+            1300
+          ]
+        ],
+        "cer": 0.0851,
+        "wer": 0.3438,
+        "char_acc_pct": 91.49,
+        "word_acc_pct": 65.62,
+        "punct_acc": 0.1667,
+        "word_precision": 0.7097,
+        "word_recall": 0.6875,
+        "exact": false,
+        "time_s": 0.768,
+        "pred": "Chapter 4: Linear Algebra Basics\nA matrix A of size m x n maps vectors\nfrom R'm into R'm viay - Ax # b.\nEigenvalues satisfy det (A -KI ) -0."
+      },
+      {
+        "case": "9_photographed_document",
+        "image_shapes": [
+          [
+            476,
+            1450
+          ]
+        ],
+        "cer": 0.0135,
+        "wer": 0.1,
+        "char_acc_pct": 98.65,
+        "word_acc_pct": 90.0,
+        "punct_acc": 1.0,
+        "word_precision": 0.9,
+        "word_recall": 0.9,
+        "exact": false,
+        "time_s": 0.316,
+        "pred": "Photographed page with desk border.\nperspective warp keeps lines readable."
+      },
+      {
+        "case": "10_mixed_hw_printed",
+        "image_shapes": [
+          [
+            428,
+            1300
+          ]
+        ],
+        "cer": 0.0231,
+        "wer": 0.2,
+        "char_acc_pct": 97.69,
+        "word_acc_pct": 80.0,
+        "punct_acc": 1.0,
+        "word_precision": 0.8182,
+        "word_recall": 0.9,
+        "exact": false,
+        "time_s": 0.751,
+        "pred": "Patient Name: Aarav K. Patel\nNotes: Needs follow-up on Monday!\nPrescribed Dose: 250mg twice daily.\nsigned: Dr. M. Rao ( 26/11/2026 )"
+      },
+      {
+        "case": "11_numbers_punctuation",
+        "image_shapes": [
+          [
+            272,
+            1450
+          ]
+        ],
+        "cer": 0.0857,
+        "wer": 0.6364,
+        "char_acc_pct": 91.43,
+        "word_acc_pct": 36.36,
+        "punct_acc": 0.9375,
+        "word_precision": 0.4615,
+        "word_recall": 0.5455,
+        "exact": false,
+        "time_s": 0.507,
+        "pred": "Invoice #42: 26/1/2026 - 81,250.75 ( 50% Off! )\ncodes: 4096, 1984, 735."
+      },
+      {
+        "case": "12_low_quality_photo",
+        "image_shapes": [
+          [
+            284,
+            1100
+          ]
+        ],
+        "cer": 0.2093,
+        "wer": 0.5556,
+        "char_acc_pct": 79.07,
+        "word_acc_pct": 44.44,
+        "punct_acc": 0.0,
+        "word_precision": 0.5833,
+        "word_recall": 0.7778,
+        "exact": false,
+        "time_s": 0.339,
+        "pred": "I The quick brown fox.\njumps over the last dog\n0 0"
+      }
+    ],
+    "load_s": 2.24
+  },
+  {
+    "model_name": "Qwen3-VL-2B-Instruct",
+    "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+    "total_time_s": 21.52,
+    "rss_mb": 4427.3,
+    "vram_mb": 4301.6,
+    "mean_cer": 0.0,
+    "mean_wer": 0.0,
+    "mean_char_acc_pct": 100.0,
+    "mean_punct_acc": 1.0,
+    "exact_rate": 1.0,
+    "cases": [
+      {
+        "case": "1_handwritten_word",
+        "image_shapes": [
+          [
+            220,
+            700
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 1.268,
+        "pred": "Education"
+      },
+      {
+        "case": "2_handwritten_sentence",
+        "image_shapes": [
+          [
+            210,
+            1300
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 0.719,
+        "pred": "Education is the most powerful weapon."
+      },
+      {
+        "case": "3_long_paragraph",
+        "image_shapes": [
+          [
+            536,
+            1350
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 3.733,
+        "pred": "Education is the most powerful weapon\nwhich you can use to change the world.\nGood OCR should read full paragraphs\nfrom top to bottom without skipping lines\nor inventing unrelated words when strokes\nare slightly tilted or connected together."
+      },
+      {
+        "case": "4_cursive_connected",
+        "image_shapes": [
+          [
+            210,
+            1350
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 0.59,
+        "pred": "Handwriting recognition works better now."
+      },
+      {
+        "case": "5_notebook_handwriting",
+        "image_shapes": [
+          [
+            280,
+            1200
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 0.957,
+        "pred": "Meet me at 5 PM tomorrow.\nBring the blue notebook!"
+      },
+      {
+        "case": "6_full_page_handwriting",
+        "image_shapes": [
+          [
+            866,
+            1350
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 3.532,
+        "pred": "Study Notes: Machine Learning\nNeural networks learn layered features\nfrom large collections of real examples.\nGradient descent updates model weights\nstep by step to reduce prediction error.\nKey points to review before Friday:\n1. Check validation accuracy honestly.\n2. Avoid overfitting on small datasets.\n3. Test complete pages in reading order."
+      },
+      {
+        "case": "7_multi_page_handwriting",
+        "image_shapes": [
+          [
+            350,
+            1100
+          ],
+          [
+            350,
+            1100
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 1.941,
+        "pred": "Page One Notes\nFirst paragraph of page one.\nSecond line ends cleanly.\nPage Two Notes\nContinued on page two.\nFinal line on page two."
+      },
+      {
+        "case": "8_printed_textbook",
+        "image_shapes": [
+          [
+            404,
+            1300
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 2.362,
+        "pred": "Chapter 4: Linear Algebra Basics\nA matrix A of size m x n maps vectors\nfrom R^n into R^m via y = Ax + b.\nEigenvalues satisfy det(A - kI) = 0."
+      },
+      {
+        "case": "9_photographed_document",
+        "image_shapes": [
+          [
+            476,
+            1450
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 0.855,
+        "pred": "Photographed page with desk border.\nPerspective warp keeps lines readable."
+      },
+      {
+        "case": "10_mixed_hw_printed",
+        "image_shapes": [
+          [
+            428,
+            1300
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 2.459,
+        "pred": "Patient Name: Aarav K. Patel\nNotes: Needs follow-up on Monday!\nPrescribed Dose: 250mg twice daily.\nSigned: Dr. M. Rao (26/11/2026)"
+      },
+      {
+        "case": "11_numbers_punctuation",
+        "image_shapes": [
+          [
+            272,
+            1450
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 2.323,
+        "pred": "Invoice #42: 26/11/2026 - $1,250.75 (50% off!)\nCodes: 4096, 1984, 735."
+      },
+      {
+        "case": "12_low_quality_photo",
+        "image_shapes": [
+          [
+            284,
+            1100
+          ]
+        ],
+        "cer": 0.0,
+        "wer": 0.0,
+        "char_acc_pct": 100.0,
+        "word_acc_pct": 100.0,
+        "punct_acc": 1.0,
+        "word_precision": 1.0,
+        "word_recall": 1.0,
+        "exact": true,
+        "time_s": 0.725,
+        "pred": "The quick brown fox\njumps over the lazy dog"
+      }
+    ],
+    "load_s": 12.62
+  }
+]
